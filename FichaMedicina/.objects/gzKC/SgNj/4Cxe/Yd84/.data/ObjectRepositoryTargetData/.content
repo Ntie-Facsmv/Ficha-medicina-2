@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OzM_GHfnvEaFYNDCOAG4HQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246646" CVScreenId="1de01651-4574-4b94-8b63-5f86131c7f9a" CvElementArea="506, 382, 387, 60" CvType="InputBox" DesignTimeRectangle="509, 384, 382, 58" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='form-control' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="cfadd785-492c-4929-b52c-7e55f9cb02c8" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1de01651-4574-4b94-8b63-5f86131c7f9a" CvTextArea="508, 356, 124, 15" CvTextArgument="Nome completo *" CvType="Text" DesignTimeRectangle="509, 346, 123, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='col-form-label ' aaname='   Nome completo *    ' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' check:innerText='Nome completo *' /&gt;" Guid="21d555e4-716a-4a4a-8a8f-e9b8ad01b652" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2bf99fccef53934a5c68a56610309bc.png" xmlns="">0WZW7GN9mTkyDW4V3jwdWgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Avançar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "sIuVy2KxZUa8SGCTUi80KA",
+  "Reference": "3V4_Lk9-gUqaq7YPHfYF4g/sIuVy2KxZUa8SGCTUi80KA",
+  "ParentRef": "3V4_Lk9-gUqaq7YPHfYF4g/4CxezW-6MU2K19DP2N8urQ",
+  "Created": "2026-01-20T13:43:46.2992039Z",
+  "Updated": "2026-01-20T13:43:46.2992039Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

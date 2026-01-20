@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Concluindo a Incrição",
+  "Type": "Screen",
+  "Id": "xlUEnMXgcESACrgcSTMo-A",
+  "Reference": "3V4_Lk9-gUqaq7YPHfYF4g/xlUEnMXgcESACrgcSTMo-A",
+  "ParentRef": "3V4_Lk9-gUqaq7YPHfYF4g/SgNj1rNfuEC01OBIUMMvqg",
+  "Created": "2026-01-20T13:46:50.672187Z",
+  "Updated": "2026-01-20T13:46:50.672187Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

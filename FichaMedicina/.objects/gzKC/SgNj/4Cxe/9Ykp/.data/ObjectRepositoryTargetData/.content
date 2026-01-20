@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VeFmxjP4Q0eW_WRuocFvVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246646" CVScreenId="95acbb72-beb3-45f1-b2c9-d6603f0eb018" CvElementArea="918, 382, 388, 60" CvType="InputBox" DesignTimeRectangle="921, 384, 383, 58" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='email' class='form-control' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5829f552-923e-442f-a126-7e0a83646157" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="95acbb72-beb3-45f1-b2c9-d6603f0eb018" CvTextArea="920, 356, 56, 15" CvTextArgument="E-mail *" CvType="Text" DesignTimeRectangle="921, 346, 55, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='evez52' tag='LABEL' type='' class='col-form-label ' aaname='   E-mail *    ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' check:innerText='E-mail *' /&gt;" Guid="80cc092a-085d-4789-9b38-328ae55708d1" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="aec26670b93fa480d00e5adcc2bd1df1.png" xmlns="">0o8jTUdKue0aY7YnthH0ZNQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

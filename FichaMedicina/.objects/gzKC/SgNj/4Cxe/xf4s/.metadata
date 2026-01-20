@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Concordo com a",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "xf4s1d8Fp0q1SgjgDphnAQ",
+  "Reference": "3V4_Lk9-gUqaq7YPHfYF4g/xf4s1d8Fp0q1SgjgDphnAQ",
+  "ParentRef": "3V4_Lk9-gUqaq7YPHfYF4g/4CxezW-6MU2K19DP2N8urQ",
+  "Created": "2026-01-20T13:39:41.5709668Z",
+  "Updated": "2026-01-20T13:39:41.5709668Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

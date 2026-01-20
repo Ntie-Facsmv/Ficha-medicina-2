@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mOSLYhvJ5k6WB6iTZ2IM6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246647" CVScreenId="ec3579f1-dfa0-4ddd-ac45-67e43a37be02" DesignTimeRectangle="579, 528, 53, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                                        ' idx='2' parentid='eiavqdq' tag='LABEL' /&gt;" Guid="7dcd0c26-e80d-4243-844f-65a372ed4abc" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e4b7949fc44dfaa3114ec469fc275ece.png" xmlns="">0MDvQjkxRGkeTiEmgMFdt1Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Portal HMV - Desenvolvimento",
+  "Type": "Screen",
+  "Id": "4CxezW-6MU2K19DP2N8urQ",
+  "Reference": "3V4_Lk9-gUqaq7YPHfYF4g/4CxezW-6MU2K19DP2N8urQ",
+  "ParentRef": "3V4_Lk9-gUqaq7YPHfYF4g/SgNj1rNfuEC01OBIUMMvqg",
+  "Created": "2026-01-20T13:15:57.1450448Z",
+  "Updated": "2026-01-20T13:15:57.1450448Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

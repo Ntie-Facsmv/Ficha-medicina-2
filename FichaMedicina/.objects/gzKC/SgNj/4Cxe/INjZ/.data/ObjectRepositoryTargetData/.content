@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dbyFj7j0MkeMqVDnNs4oVA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246646" CVScreenId="28a3d1cc-d34e-4de2-8c0d-326ce5f2cb88" CvElementArea="506, 382, 387, 60" CvType="InputBox" DesignTimeRectangle="509, 384, 382, 58" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='form-control' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="1691530c-f502-4fab-aa1d-565b5587d489" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="28a3d1cc-d34e-4de2-8c0d-326ce5f2cb88" CvTextArea="508, 356, 124, 15" CvTextArgument="Nome completo *" CvType="Text" DesignTimeRectangle="509, 346, 123, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='col-form-label ' aaname='   Nome completo *    ' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' check:innerText='Nome completo *' /&gt;" Guid="eba45859-6e8a-4577-9d1d-fe467e318066" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2bf99fccef53934a5c68a56610309bc.png" xmlns="">0S6TJWYooJ0uMtFboxiIXLw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

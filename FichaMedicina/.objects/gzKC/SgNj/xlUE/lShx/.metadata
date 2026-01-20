@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Bairro ",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "lShxYmkY9U20aAxwmCvmoQ",
+  "Reference": "3V4_Lk9-gUqaq7YPHfYF4g/lShxYmkY9U20aAxwmCvmoQ",
+  "ParentRef": "3V4_Lk9-gUqaq7YPHfYF4g/xlUEnMXgcESACrgcSTMo-A",
+  "Created": "2026-01-20T13:52:21.176013Z",
+  "Updated": "2026-01-20T13:52:21.176013Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

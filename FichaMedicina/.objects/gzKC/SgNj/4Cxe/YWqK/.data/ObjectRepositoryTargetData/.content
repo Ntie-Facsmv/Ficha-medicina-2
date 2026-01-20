@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hNrMmsaWKE-UuMeYh5Wyzg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246646" CVScreenId="f9050bcb-ab05-4957-877e-59ded2a2087b" CvElementArea="919, 397, 386, 59" CvType="InputBox" DesignTimeRectangle="921, 398, 383, 58" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl name='data[65208]' tag='INPUT' type='text' class='form-control' aaname='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="1b6c1fcd-fa77-48b5-a7d8-72de7b47b105" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f9050bcb-ab05-4957-877e-59ded2a2087b" CvTextArea="920, 370, 190, 18" CvTextArgument="Disponibilidade de contato" CvType="Text" DesignTimeRectangle="921, 360, 189, 38" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='   Disponibilidade de contato    ' tag='LABEL' type='' class='col-form-label ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Disponibilidade de contato' /&gt;" Guid="31b58e1f-c800-48e7-9def-efd67fb04232" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6b74e5c05ed9c99b1ba015b2088e9669.png" xmlns="">0DY9LGFzokEyW-YB_1a-vjQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

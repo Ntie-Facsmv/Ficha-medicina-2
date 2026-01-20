@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="caXUgC4p7kWoDPFG8opTmQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246646" CVScreenId="b0e9b60e-2b70-4663-8fa7-72019740b9dc" CvElementArea="1205, 619, 101, 44" CvTextArea="1221, 634, 64, 17" CvTextArgument="AVANÇAR" CvType="Button" DesignTimeRectangle="1207, 621, 97, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='button' class='ps-button btn btn-raised btn btn-primary btn-md' aaname='  Avançar    ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='AVANÇAR' /&gt;" Guid="f355037d-14a7-40e6-a2ef-5651a1df3b78" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b0e9b60e-2b70-4663-8fa7-72019740b9dc" CvElementArea="1205, 619, 101, 44" CvTextArea="1221, 634, 64, 17" CvTextArgument="AVANÇAR" CvType="Button" DesignTimeRectangle="1223, 631, 62, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentname='data[button]' tag='SPAN' type='' class='' aaname='Avançar' matching:parentname='fuzzy' fuzzylevel:parentname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='AVANÇAR' /&gt;" Guid="49fa58c7-d41c-45df-ac69-0d3045b1f9cc" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d37a01bab1832f4e8ebd8f44608b10f8.png" xmlns="">0Ui9cg-rlcEqo1DPhiz3Lag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

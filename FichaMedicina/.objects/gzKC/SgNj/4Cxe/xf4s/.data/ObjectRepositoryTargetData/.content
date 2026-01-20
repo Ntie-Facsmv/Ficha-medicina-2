@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="r4RYoh-sQ0aK5Q37nHRfCw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="portal.apprbs.com.br/hmv-dev/passo/246646" CVScreenId="85c61c1c-32b4-49ab-97dd-9286f36d7290" CvElementArea="507, 499, 23, 22" CvType="CheckBox" DesignTimeRectangle="509, 498, 19, 24" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='checkbox' class='form-check-input is-invalid' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b784802b-bcc0-425a-9d47-3b7ffbe792cb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Portal HMV - Desenvolvimento' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="85c61c1c-32b4-49ab-97dd-9286f36d7290" CvTextArea="533, 500, 103, 14" CvTextArgument="Concordo com a" CvType="Text" DesignTimeRectangle="534, 500, 102, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentname='coluna' tag='STRONG' type='' class='' aaname='Concordo com a' matching:parentname='fuzzy' fuzzylevel:parentname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Concordo com a' /&gt;" Guid="0ee51517-0052-43ec-9493-0fa2bf78b9c5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6b5412b21baac225b7703e5b4fa0c6c6.png" xmlns="">08X0-yuijRka0sH-ifFPHiA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

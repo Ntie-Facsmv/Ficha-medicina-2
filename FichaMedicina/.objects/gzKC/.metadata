@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Portal HMV - Desenvolvimento",
+  "Type": "App",
+  "Id": "gzKCM4Ti10qo7zgtZyOP-A",
+  "Reference": "3V4_Lk9-gUqaq7YPHfYF4g/gzKCM4Ti10qo7zgtZyOP-A",
+  "Created": "2026-01-20T13:15:57.0903719Z",
+  "Updated": "2026-01-20T13:15:57.0903719Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
