@@ -20457,15 +20457,15 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\william.bos\\.nuget\\packages\\": {}
+    "C:\\Users\\boswi\\.nuget\\packages\\": {}
   },
   "project": {
     "restore": {
       "projectUniqueName": "FichaMedicina",
       "projectName": "FichaMedicina",
-      "projectPath": "C:\\Users\\william.bos\\Documents\\UiPath\\FichaMedicina\\.local",
-      "packagesPath": "C:\\Users\\william.bos\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\william.bos\\Documents\\UiPath\\FichaMedicina\\.local",
+      "projectPath": "C:\\Users\\boswi\\OneDrive\\Desktop\\ProjetoFichaMedicina\\FichaMedicina\\.local",
+      "packagesPath": "C:\\Users\\boswi\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\boswi\\OneDrive\\Desktop\\ProjetoFichaMedicina\\FichaMedicina\\.local",
       "UsingMicrosoftNETSdk": false,
       "restoreAuditProperties": {
         "enableAudit": "False"
@@ -20490,7 +20490,7 @@
             "version": "[25.10.22, 25.10.22]"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Users\\william.bos\\AppData\\Local\\Programs\\UiPathPlatform\\Studio\\26.0.182-cloud.21895\\PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\boswi\\AppData\\Local\\Programs\\UiPathPlatform\\Studio\\26.0.185-cloud.22017\\PortableRuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {
